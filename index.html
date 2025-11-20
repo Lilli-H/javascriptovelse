@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js"></script>
+<body>
+    <section class="grid">
+    <section class="thing">
+        <article>
+        <h1>Navneskild</h1>
+        <h4>Print dit eget</h4>
+        </article>
+        <article class="under">
+        <h2>Om dig</h2>
+        <input id="nameinput" oninput="namechange()" placeholder="Indtast name">
+        <input id="titelinput" oninput="titelchange()" placeholder="Indtast titel">
+        <input id="organisationinput" oninput="organisationchange()" placeholder="Indtast organisation">
+        </article>
+        <article class="other">
+        <h2>Rolle</h2>
+        <button id="Studerende" onclick="changecolor()">Studerende</button>
+        <button id="Underviser" onclick="changecolorpurple()">Underviser</button>
+        <button id="Virksomhed" onclick="changecolorblue()">Virksomhed</button>
+        </article>
+    </section>
+
+    <section class="space">
+
+    <section class="Navneskild">
+        <section class="around">
+        <div id="grey"></div>
+        
+        <section id="name">
+            <article class="help">
+        <h2 id="yourname">Rikke Lassen</h2>
+        <h4 id="titel">Multimediadesigner</h4>
+        <div id="othergrey"></div>
+        <p id="organisation">Erhversakademi Sydvest</p>
+        </article>
+        <button id="button">Studerende</button>
+        </section>
+        </section>
+        <section class="footer">
+            <article class="job">
+            <h4>JobFestival</h4>
+            <p>Sonderborg 2025</p>
+            </article>
+            <img src="Logo.png" alt="logo">
+        </section>
+    </section>
+    </section>
+    </section>
+    
+</body>
+</html>

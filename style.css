@@ -1,0 +1,133 @@
+body{
+    background-color: white;
+
+}
+
+h1{
+    margin: 0;
+}
+
+
+h4{
+    margin: 0;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    column-gap: 10px;
+
+}
+
+.thing{
+    padding: 50px;
+}
+
+.space{
+    grid-column: 2/3;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Navneskild{
+   height: fit-content;
+   width: fit-content;
+   background-color: white;
+   border-radius: 10px;
+   width: 500px;
+   box-shadow: 0 10px 15px 0 rgb(37, 37, 37);
+}
+
+.job{
+    display: flex;
+    flex-direction: column;
+}
+
+#grey{
+    height: 200px;
+    width: 150px;
+    background-color: grey;
+}
+
+#othergrey{
+    height: 3px;
+    background-color: gray;
+}
+
+.around{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px;
+}
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: yellowgreen;
+    padding: 10px;
+    border-radius: 0 0 10px 10px;
+    
+    
+}
+
+.footer img{
+    box-sizing: border-box;
+    object-fit: contain;
+    
+}
+#name{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.under{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.other{
+    display: flex;
+    flex-direction: column;
+    gap: 10px; 
+}
+
+button{
+    padding: 10px;
+    border-radius: 5px;
+    
+    
+}
+
+input{
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#Studerende{
+    background-color: greenyellow;
+}
+
+#Underviser{
+    background-color: blueviolet;
+}
+
+#Virksomhed{
+    background-color: aqua;
+}
+
+@media print {
+    .thing{
+        display: none;
+    }
+
+    *{
+       
+        print-color-adjust: exact;
+    }
+  
+}
