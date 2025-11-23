@@ -31,3 +31,5 @@ document.querySelector('#button').style.backgroundColor = "aqua"
 document.querySelector('.footer').style.backgroundColor = "aqua"
 document.querySelector('#button').innerText = ('Virksomhed')
 }
+
+

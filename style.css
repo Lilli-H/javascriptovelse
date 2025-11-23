@@ -90,6 +90,7 @@ h4{
     gap: 10px;
 }
 
+
 .other{
     display: flex;
     flex-direction: column;
@@ -110,14 +111,79 @@ input{
 
 #Studerende{
     background-color: greenyellow;
+    transition: all 1s;
+}
+
+#Studerende:focus{
+    transform: rotate(360deg);
 }
 
 #Underviser{
     background-color: blueviolet;
+     transition: all 1s;
+}
+#Underviser:focus{
+    transform: rotate(360deg);
 }
 
 #Virksomhed{
     background-color: aqua;
+     transition: all 1s;
+}
+#Virksomhed:focus{
+    transform: rotate(360deg);
+}
+
+#nameinput{
+    transition: all 1s;
+}
+#nameinput:hover{
+    scale: 1.5;
+}
+
+#titelinput{
+    transition: all 1s;
+}
+#titelinput:hover{
+    scale: 1.5;
+}
+#organisationinput{
+    transition: all 1s;
+}
+#organisationinput:hover{
+    scale: 1.5;
+}
+
+#print{
+    padding: 10px;
+    background-color: red;
+    margin-top: 20px;
+    animation-name: move;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    position: absolute;
+}
+
+@keyframes move{
+    10%{
+        left: 100px; top: 200px;  background-color: orange;
+    }
+
+     20%{
+        left: 300px; top: 50px; background-color: yellow; rotate: calc(180deg);
+    }
+
+    50%{
+        left: 600px; top: 200px; rotate: calc(180deg); background-color: green; rotate: calc(360deg);
+    }
+    75%{
+        left: 700px; top: 300px; background-color: blue;rotate: calc(180deg);
+    }
+
+    80%{
+        left: 200px; top: 400px; background-color: blueviolet;
+    }
+
 }
 
 @media print {
@@ -128,6 +194,15 @@ input{
     *{
        
         print-color-adjust: exact;
+    }
+
+    .space{
+        background-color: white;
+    }
+
+    .Navneskild{
+        box-shadow: none;
+        border: 1px solid gray;
     }
   
 }
